@@ -1,5 +1,5 @@
 Welcome to the 73772121111 wiki!
-Welcome to the 73772121111-wiki wiki!
+
 # Q1: Virtualization
 
 ## 1. Download and install Virtual Box:
