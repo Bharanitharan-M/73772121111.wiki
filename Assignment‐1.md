@@ -6,7 +6,7 @@ Welcome to the 73772121111 wiki!
 ![Screenshot (124)](https://github.com/Bharanitharan-M/73772121111/assets/121181349/79c175fa-9600-4bcc-bfed-5a1b6498a088)
 
 ## 2. Download the Ubuntu VM from osboxes.org:
-
+![Screenshot (124)](https://github.com/Bharanitharan-M/73772121111/assets/121181349/79c175fa-9600-4bcc-bfed-5a1b6498a088)
 
 ## 3. Import the Ubuntu VM in the virtual box by creating a new VM :
 ![Screenshot (124)](https://github.com/Bharanitharan-M/73772121111/assets/121181349/71a1cc2e-4052-4e32-b955-5b4714675bee)
